@@ -1,7 +1,7 @@
 {
   description = "gitapex external toolchain (SSoT for uv/gh/actionlint/zizmor/python/bun/lychee + apm/rtk/betterleaks)";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
   outputs = { nixpkgs, ... }:
     let
